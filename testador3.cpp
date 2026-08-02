@@ -19,12 +19,13 @@ static bool converterInteiro(const char *texto, int *valor) {
 }
 
 static bool obterAlgoritmo(const char *nome, int *algoritmo) {
-    if (strcmp(nome, "padrao") == 0) {
+    std::string texto = nome; 
+    if (texto == "padrao") {
         *algoritmo = ALGORITMO_PADRAO;
         return true;
     }
 
-    if (strcmp(nome, "adaptado") == 0) {
+    if (texto == "adaptado") {
         *algoritmo = ALGORITMO_ADAPTADO;
         return true;
     }

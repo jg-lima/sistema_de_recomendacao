@@ -28,23 +28,7 @@ static bool matrizesInteirasIguais(
     const std::vector<std::vector<int> > *matriz_a,
     const std::vector<std::vector<int> > *matriz_b
 ) {
-    if (matriz_a->size() != matriz_b->size()) {
-        return false;
-    }
-
-    for (size_t i = 0; i < matriz_a->size(); i++) {
-        if ((*matriz_a)[i].size() != (*matriz_b)[i].size()) {
-            return false;
-        }
-
-        for (size_t j = 0; j < (*matriz_a)[i].size(); j++) {
-            if ((*matriz_a)[i][j] != (*matriz_b)[i][j]) {
-                return false;
-            }
-        }
-    }
-
-    return true;
+    return *matriz_a == *matriz_b;
 }
 
 static bool matrizesReaisIguais(
